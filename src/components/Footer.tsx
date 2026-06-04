@@ -107,7 +107,7 @@ export default function Footer() {
               rel="noopener noreferrer"
               className="hover:text-white transition-colors"
             >
-              Creado por MANATAI WEB DESIGNER COMPANY
+              Creado por MANTAI WEB DESIGNER COMPANY
             </a>
           </div>
         </div>
