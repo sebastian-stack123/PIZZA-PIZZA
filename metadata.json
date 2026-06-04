@@ -1,0 +1,6 @@
+{
+  "name": "La Pizza by Pizza Pizza",
+  "description": "Página web moderna para restaurante de pizza artesanal en Santa Ana, Costa Rica",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
